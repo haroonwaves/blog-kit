@@ -1,3 +1,5 @@
+'use client';
+
 import { useState, useMemo } from 'react';
 import type { ContentMeta } from '../types';
 import { useDebounce } from './useDebounce';

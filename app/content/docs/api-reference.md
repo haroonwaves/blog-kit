@@ -106,7 +106,7 @@ Renders a single content item card with category badges, reading time, and date.
 | `basePath`        | `string`                        | `'/blog'`  | Base path for content links                |
 | `renderLink`      | `(href, children) => ReactNode` | —          | Custom link renderer (e.g. Next.js `Link`) |
 | `className`       | `string`                        | —          | Additional CSS classes                     |
-| `showCategory`    | `boolean`                       | `true`     | Show category badge                        |
+| `showCategory`    | `boolean`                       | `true`     | Show category badges (up to 2)             |
 | `showReadingTime` | `boolean`                       | `true`     | Show reading time                          |
 | `showDate`        | `boolean`                       | `true`     | Show publication date                      |
 
@@ -117,15 +117,16 @@ Renders a single content item card with category badges, reading time, and date.
 Renders markdown content with syntax highlighting (Prism), GFM support, heading anchor links, and
 styled typography. Supports custom component overrides.
 
-| Prop              | Type                            | Default    | Description                             |
-| ----------------- | ------------------------------- | ---------- | --------------------------------------- |
-| `body`            | `string`                        | _required_ | Markdown content to render              |
-| `metadata`        | `ContentMeta`                   | _required_ | Content metadata object                 |
-| `className`       | `string`                        | —          | Additional CSS classes                  |
-| `components`      | `Record<string, ComponentType>` | —          | Override default HTML element renderers |
-| `showCategory`    | `boolean`                       | `true`     | Show category badge                     |
-| `showReadingTime` | `boolean`                       | `true`     | Show reading time                       |
-| `showDate`        | `boolean`                       | `true`     | Show publication date                   |
+| Prop              | Type                            | Default    | Description                                   |
+| ----------------- | ------------------------------- | ---------- | --------------------------------------------- |
+| `body`            | `string`                        | _required_ | Markdown content to render                    |
+| `metadata`        | `ContentMeta`                   | _required_ | Content metadata object                       |
+| `className`       | `string`                        | —          | Additional CSS classes for prose wrapper      |
+| `components`      | `Record<string, ComponentType>` | —          | Override default HTML element renderers       |
+| `showCategory`    | `boolean`                       | `true`     | Show category badge                           |
+| `showReadingTime` | `boolean`                       | `true`     | Show reading time                             |
+| `showDate`        | `boolean`                       | `true`     | Show publication date                         |
+| `showBuiltWith`   | `boolean`                       | `true`     | Show the floating "Built with Blog-kit" badge |
 
 **Overridable elements:** `h1`–`h6`, `p`, `a`, `blockquote`, `code`, `pre`, `img`, `table`, `thead`,
 `tbody`, `tr`, `th`, `td`, `ul`, `ol`, `li`, `strong`, `em`, `del`, `hr`, `br`, `input`
@@ -173,6 +174,17 @@ keep theme backgrounds consistent.
 | ----------- | ----------------- | ---------- | -------------------------------------- |
 | `children`  | `React.ReactNode` | _required_ | The components or page content to wrap |
 | `className` | `string`          | —          | Additional CSS classes                 |
+
+---
+
+##### `BlogKitBadge`
+
+Renders the floating `"Built with Blog-kit"` badge in the bottom-right corner. Included
+automatically in `ContentRenderer` when `showBuiltWith` is `true`.
+
+| Prop        | Type     | Default | Description            |
+| ----------- | -------- | ------- | ---------------------- |
+| `className` | `string` | —       | Additional CSS classes |
 
 ---
 

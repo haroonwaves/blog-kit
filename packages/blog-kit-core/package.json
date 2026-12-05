@@ -1,10 +1,22 @@
 {
 	"name": "@haroonwaves/blog-kit-core",
 	"version": "2.1.3",
-	"main": "dist/index.js",
-	"module": "dist/index.mjs",
-	"types": "dist/index.d.ts",
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
 	"type": "module",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			},
+			"require": {
+				"types": "./dist/index.d.cts",
+				"default": "./dist/index.cjs"
+			}
+		}
+	},
 	"files": [
 		"dist"
 	],
@@ -21,6 +33,15 @@
 	],
 	"author": "Haroon (https://github.com/haroonwaves)",
 	"license": "MIT",
+	"homepage": "https://blog-kit.haroonwaves.com",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/haroonwaves/blog-kit.git",
+		"directory": "packages/blog-kit-core"
+	},
+	"bugs": {
+		"url": "https://github.com/haroonwaves/blog-kit/issues"
+	},
 	"scripts": {
 		"build": "tsup src/index.ts --format cjs,esm --dts",
 		"type-check": "tsc --noEmit"

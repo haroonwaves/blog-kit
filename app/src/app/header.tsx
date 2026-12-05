@@ -53,52 +53,16 @@ export default function Header() {
 							aria-hidden="true"
 							className="shrink-0"
 						>
+							<rect x="3" y="3" width="7.5" height="18" rx="2.5" fill="currentColor" />
+							<rect x="12.5" y="3" width="8.5" height="10.5" rx="2.5" fill="currentColor" />
 							<rect
-								x="2"
-								y="3"
-								width="9"
-								height="18"
-								rx="2"
-								stroke="currentColor"
-								strokeWidth="2"
-							/>
-							<rect
-								x="13"
-								y="3"
-								width="9"
-								height="18"
-								rx="2"
+								x="12.5"
+								y="15.5"
+								width="8.5"
+								height="5.5"
+								rx="2.5"
 								fill="currentColor"
-								fillOpacity="0.18"
-								stroke="currentColor"
-								strokeWidth="2"
-							/>
-							<line
-								x1="5"
-								y1="8"
-								x2="8"
-								y2="8"
-								stroke="currentColor"
-								strokeWidth="1.8"
-								strokeLinecap="round"
-							/>
-							<line
-								x1="5"
-								y1="12"
-								x2="8"
-								y2="12"
-								stroke="currentColor"
-								strokeWidth="1.8"
-								strokeLinecap="round"
-							/>
-							<line
-								x1="16"
-								y1="8"
-								x2="19"
-								y2="8"
-								stroke="currentColor"
-								strokeWidth="1.8"
-								strokeLinecap="round"
+								fillOpacity="0.45"
 							/>
 						</svg>
 						<span className="text-base font-bold tracking-tight sm:text-lg">BLOG KIT</span>

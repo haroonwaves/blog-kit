@@ -1,17 +1,22 @@
 import { DocsSidebar } from '@/components/docs-sidebar';
+import { MobileNav } from '@/components/mobile-nav';
+import { ScrollToTop } from '@/components/scroll-to-top';
 
 export default function DocsLayout({ children }: { children: React.ReactNode }) {
 	return (
-		<div className="min-h-screen overflow-x-hidden">
-			<DocsSidebar />
-			<div className="lg:ml-76 max-w-full relative">
-				{/* Subtle dot pattern background */}
-				<div className="fixed inset-0 bg-[radial-gradient(circle_at_1px_1px,rgb(0_0_0/0.05)_1px,transparent_0)] bg-size-[24px_24px] pointer-events-none -z-10" />
-
-				<main className="relative mx-auto max-w-7xl px-4 lg:px-8 py-10 lg:py-5 ">
-					<div>{children}</div>
-				</main>
+		<>
+			<ScrollToTop />
+			<MobileNav />
+			<div className="flex min-h-[calc(100vh-4rem)]">
+				<DocsSidebar />
+				<div className="flex flex-1 overflow-x-hidden">
+					<div className="mx-auto w-full max-w-7xl">
+						<main className="mx-auto max-w-5xl px-4 py-10 lg:px-8 lg:py-8">
+							<div>{children}</div>
+						</main>
+					</div>
+				</div>
 			</div>
-		</div>
+		</>
 	);
 }

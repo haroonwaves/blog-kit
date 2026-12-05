@@ -18,39 +18,38 @@ const geistMono = Geist_Mono({
 	subsets: ['latin'],
 });
 
+const BASE_URL = 'https://blog-kit.haroonwaves.com';
+const SITE_TITLE = 'Blog Kit — Markdown Blog & Docs Toolkit for Next.js';
+const SITE_DESCRIPTION =
+	'Ship fast, SEO-ready markdown blogs and documentation sites in Next.js App Router. Server-side frontmatter parsing, Prism syntax highlighting, and instant React search hooks.';
+
 export const metadata: Metadata = {
-	metadataBase: new URL('https://blog-kit.haroonwaves.com'),
+	metadataBase: new URL(BASE_URL),
 	title: {
-		default: 'Blog Kit - Build Your Own Professional Blog with Next.js & Markdown',
+		default: SITE_TITLE,
 		template: '%s | Blog Kit',
 	},
-	description:
-		'The ultimate Next.js toolkit for building professional markdown-based blogs and documentation sites in minutes. ',
+	description: SITE_DESCRIPTION,
 	keywords: [
-		'build a blog',
-		'create blog',
-		'build a content site',
-		'create documentation',
-		'markdown portfolio',
-		'content toolkit',
-		'blog framework',
-		'static site generator',
-		'TypeScript content engine',
-		'React developer docs',
-		'Next.js content site',
-		'blog toolkit',
-		'personal portfolio',
-		'developer docs',
-		'markdown to site',
-		'content CMS',
-		'headless content',
-		'documentation site',
-		'static site generator',
-		'open source toolkit',
+		'nextjs markdown blog',
+		'nextjs documentation toolkit',
+		'blog-kit',
+		'haroonwaves blog-kit',
+		'react 19 markdown renderer',
+		'nextjs app router blog',
+		'markdown frontmatter parser',
+		'static site generator nextjs',
+		'typescript blog engine',
+		'react content list',
+		'prism syntax highlighting nextjs',
+		'developer blog template',
 	],
 	authors: [{ name: 'Haroon', url: 'https://github.com/haroonwaves' }],
 	creator: 'Haroon',
-	publisher: 'Blog Kit',
+	publisher: 'Haroon',
+	alternates: {
+		canonical: '/',
+	},
 	formatDetection: {
 		email: false,
 		address: false,
@@ -59,26 +58,24 @@ export const metadata: Metadata = {
 	openGraph: {
 		type: 'website',
 		locale: 'en_US',
-		url: 'https://blog-kit.haroonwaves.com',
-		title: 'Blog Kit - Build Professional Content Sites with Next.js & Markdown',
-		description:
-			'The ultimate Next.js toolkit for building professional blogs, documentation, and portfolios in minutes with zero configuration. Perfect for developers building modern content sites.',
+		url: BASE_URL,
+		title: SITE_TITLE,
+		description: SITE_DESCRIPTION,
 		siteName: 'Blog Kit',
 		images: [
 			{
-				url: '/og-image.png',
+				url: `${BASE_URL}/og-image.png`,
 				width: 1200,
 				height: 630,
-				alt: 'Blog Kit - Build Professional Content Sites',
+				alt: SITE_TITLE,
 			},
 		],
 	},
 	twitter: {
 		card: 'summary_large_image',
-		title: 'Blog Kit - Build Professional Content Sites with Next.js & Markdown',
-		description:
-			'The ultimate Next.js toolkit for building professional blogs and documentation in minutes with zero configuration.',
-		images: ['/og-image.png'],
+		title: SITE_TITLE,
+		description: SITE_DESCRIPTION,
+		images: [`${BASE_URL}/og-image.png`],
 		creator: '@haroonwaves',
 	},
 	robots: {
@@ -95,7 +92,6 @@ export const metadata: Metadata = {
 	icons: {
 		icon: '/favicon.ico',
 		shortcut: '/favicon.ico',
-		apple: '/apple-touch-icon.png',
 	},
 	manifest: '/site.webmanifest',
 };
@@ -108,12 +104,7 @@ export default function RootLayout({
 	return (
 		<html lang="en" suppressHydrationWarning>
 			<body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-				<ThemeProvider
-					attribute="class"
-					defaultTheme="system"
-					enableSystem
-					disableTransitionOnChange
-				>
+				<ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
 					<Header />
 					{children}
 					<BlogKitMarketing />

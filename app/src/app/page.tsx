@@ -75,7 +75,7 @@ export default function HomePage() {
 		description:
 			'Next.js-first toolkit for building markdown-based blogs, documentation sites, and portfolios. Includes server-side frontmatter parsing and React 19 UI components.',
 		url: BASE_URL,
-		softwareVersion: '2.1.3',
+		softwareVersion: '2.2.0',
 		programmingLanguage: 'TypeScript',
 		keywords:
 			'nextjs markdown blog, react markdown renderer, documentation site generator, blog-kit',

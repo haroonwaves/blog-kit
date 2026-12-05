@@ -48,11 +48,11 @@ importers:
   app:
     dependencies:
       '@haroonwaves/blog-kit-core':
-        specifier: ^2.1.3
-        version: 2.1.3
+        specifier: ^2.2.0
+        version: 2.2.0
       '@haroonwaves/blog-kit-react':
-        specifier: ^2.1.3
-        version: 2.1.3(@types/react@19.2.15)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        specifier: ^2.2.0
+        version: 2.2.0(@types/react@19.2.15)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@radix-ui/react-slot':
         specifier: ^1.2.4
         version: 1.2.4(@types/react@19.2.15)(react@19.2.1)
@@ -324,11 +324,11 @@ packages:
     resolution: {integrity: sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
 
-  '@haroonwaves/blog-kit-core@2.1.3':
-    resolution: {integrity: sha512-eOfHrxwsPIYrbIMDwWu9Yux3fHKZJYMOwZYtyCDY8JA1R/Cs09b3MuiVU+4YEbcpah2vd3W5Bzlf1HOCctPKqw==}
+  '@haroonwaves/blog-kit-core@2.2.0':
+    resolution: {integrity: sha512-zsDw4R1+bzTHiS7FG3k2CMNngp+lBokDC65KsC4vSiubQtZ2XOO0VoEmhcgQnvX4vtzfbsAx07ku4YHDzKWzUw==}
 
-  '@haroonwaves/blog-kit-react@2.1.3':
-    resolution: {integrity: sha512-NlarwqeuH0D9tDmZXKsN44yvdmPY5nshADcaoUU7rpb877fBih6rWyPrtMMtL4mfmXS1hRR2H4rkVvmCTBpUHQ==}
+  '@haroonwaves/blog-kit-react@2.2.0':
+    resolution: {integrity: sha512-xmtyFAz8ZkcDbZ/+eqnDK9p/d/VRtl+343gL8SyTgQw+MrwvkiqYo1iZ1DTGzhPghGtBoyWPaSzJAjCK99AjxQ==}
     peerDependencies:
       react: '>=19'
       react-dom: '>=19'
@@ -2849,12 +2849,12 @@ snapshots:
 
   '@eslint/js@8.57.1': {}
 
-  '@haroonwaves/blog-kit-core@2.1.3':
+  '@haroonwaves/blog-kit-core@2.2.0':
     dependencies:
       gray-matter: 4.0.3
       reading-time: 1.5.0
 
-  '@haroonwaves/blog-kit-react@2.1.3(@types/react@19.2.15)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
+  '@haroonwaves/blog-kit-react@2.2.0(@types/react@19.2.15)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
     dependencies:
       prismjs: 1.30.0
       react: 19.2.1

@@ -48,11 +48,11 @@ importers:
   app:
     dependencies:
       '@haroonwaves/blog-kit-core':
-        specifier: ^2.0.0
-        version: 2.1.0
+        specifier: workspace:*
+        version: link:../packages/blog-kit-core
       '@haroonwaves/blog-kit-react':
-        specifier: ^2.0.0
-        version: 2.1.0(@types/react@19.2.15)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        specifier: workspace:*
+        version: link:../packages/blog-kit-react
       '@radix-ui/react-slot':
         specifier: ^1.2.4
         version: 1.2.4(@types/react@19.2.15)(react@19.2.1)
@@ -323,15 +323,6 @@ packages:
   '@eslint/js@8.57.1':
     resolution: {integrity: sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
-
-  '@haroonwaves/blog-kit-core@2.1.0':
-    resolution: {integrity: sha512-POr90AMOago6fwflmm8xZpWtmg8+nItqNanwpjNF/HrRoZ1Mu5Vr8Nn40Atizkr6AtmQFgEKP0HF3V3XOWxAnQ==}
-
-  '@haroonwaves/blog-kit-react@2.1.0':
-    resolution: {integrity: sha512-jOK8XKFoXHPdL4s8EDD8al0uQTe/vy3zh4TQ5GuzIzADSdWpGIT1tQ6DQmKGfUeW7Zj5LFmPplI0fxmU4M9WqQ==}
-    peerDependencies:
-      react: '>=19'
-      react-dom: '>=19'
 
   '@humanwhocodes/config-array@0.13.0':
     resolution: {integrity: sha512-DZLEEqFWQFiyK6h5YIeynKx7JlvCYWL0cImfSRXZ9l4Sg2efkFGTuFf6vzXjK1cq6IYkU+Eg/JizXw+TD2vRNw==}
@@ -2848,25 +2839,6 @@ snapshots:
       - supports-color
 
   '@eslint/js@8.57.1': {}
-
-  '@haroonwaves/blog-kit-core@2.1.0':
-    dependencies:
-      gray-matter: 4.0.3
-      reading-time: 1.5.0
-
-  '@haroonwaves/blog-kit-react@2.1.0(@types/react@19.2.15)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
-    dependencies:
-      prismjs: 1.30.0
-      react: 19.2.1
-      react-dom: 19.2.1(react@19.2.1)
-      react-markdown: 10.1.0(@types/react@19.2.15)(react@19.2.1)
-      rehype-prism-plus: 2.0.2
-      rehype-raw: 7.0.0
-      rehype-slug-custom-id: 2.0.0
-      remark-gfm: 4.0.1
-    transitivePeerDependencies:
-      - '@types/react'
-      - supports-color
 
   '@humanwhocodes/config-array@0.13.0':
     dependencies:

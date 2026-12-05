@@ -4,18 +4,13 @@
 	"description": "Create your own blog in minutes with Blog Kit. A modern toolkit for building beautiful markdown-based blogs.",
 	"start_url": "/",
 	"display": "standalone",
-	"background_color": "#ffffff",
-	"theme_color": "#000000",
+	"background_color": "#09090b",
+	"theme_color": "#09090b",
 	"icons": [
 		{
-			"src": "/favicon.ico",
+			"src": "/favicon.svg",
 			"sizes": "any",
-			"type": "image/x-icon"
-		},
-		{
-			"src": "/apple-touch-icon.png",
-			"sizes": "180x180",
-			"type": "image/png"
+			"type": "image/svg+xml"
 		}
 	],
 	"categories": ["productivity", "development", "utilities"],

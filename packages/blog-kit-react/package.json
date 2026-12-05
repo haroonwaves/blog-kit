@@ -1,11 +1,26 @@
 {
 	"name": "@haroonwaves/blog-kit-react",
 	"version": "2.1.3",
-	"main": "dist/index.js",
-	"module": "dist/index.mjs",
-	"types": "dist/index.d.ts",
-	"style": "dist/style.css",
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"style": "./dist/style.css",
 	"type": "module",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			},
+			"require": {
+				"types": "./dist/index.d.cts",
+				"default": "./dist/index.cjs"
+			}
+		},
+		"./dist/style.css": "./dist/style.css",
+		"./dist/index.css": "./dist/index.css",
+		"./dist/prism.css": "./dist/prism.css"
+	},
 	"files": [
 		"dist"
 	],
@@ -22,9 +37,18 @@
 	],
 	"author": "Haroon (https://github.com/haroonwaves)",
 	"license": "MIT",
+	"homepage": "https://blog-kit.haroonwaves.com",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/haroonwaves/blog-kit.git",
+		"directory": "packages/blog-kit-react"
+	},
+	"bugs": {
+		"url": "https://github.com/haroonwaves/blog-kit/issues"
+	},
 	"scripts": {
-		"build:css": "pnpm exec tailwindcss -i ./src/tailwind.css -o ./dist/style.css --minify",
-		"build": "pnpm build:css && tsup src/index.ts --format cjs,esm --dts --external react --external react-dom",
+		"build:css": "pnpm exec tailwindcss -i ./src/tailwind.css -o ./dist/style.css --minify && cp src/prism.css dist/prism.css && cp src/prism.css dist/index.css",
+		"build": "pnpm build:css && tsup",
 		"type-check": "tsc --noEmit"
 	},
 	"peerDependencies": {

@@ -22,7 +22,7 @@ using the power of Next.js and React server components.
 
 - ✅ Parse markdown files with frontmatter (using
   [gray-matter](https://github.com/jonschlinkert/gray-matter))
-- ✅ Extract content metadata (title, description, date, category)
+- ✅ Extract content metadata (title, description, date, categories)
 - ✅ Calculate reading time automatically (using
   [reading-time](https://github.com/ngryman/reading-time))
 - ✅ Sort items by date (newest first)

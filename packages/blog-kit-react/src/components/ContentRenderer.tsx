@@ -8,6 +8,7 @@ import type { ContentMeta } from '../types';
 
 import '../prism.css';
 import { Badge } from './Badge';
+import { BlogKitBadge } from './BlogKitBadge';
 
 export interface ContentRendererProps {
 	body: string;
@@ -17,6 +18,7 @@ export interface ContentRendererProps {
 	showCategory?: boolean;
 	showReadingTime?: boolean;
 	showDate?: boolean;
+	showBuiltWith?: boolean;
 }
 
 const defaultComponents = {
@@ -193,6 +195,7 @@ export function ContentRenderer({
 	showCategory = true,
 	showReadingTime = true,
 	showDate = true,
+	showBuiltWith = true,
 }: ContentRendererProps) {
 	const mergedComponents = { ...defaultComponents, ...components };
 
@@ -242,6 +245,7 @@ export function ContentRenderer({
 					{body}
 				</ReactMarkdown>
 			</div>
+			{showBuiltWith && <BlogKitBadge />}
 		</>
 	);
 }

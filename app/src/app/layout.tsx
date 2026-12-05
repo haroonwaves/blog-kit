@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import { ThemeProvider } from '@/components/theme-provider';
 import Header from '@/app/header';
-import { BlogKitMarketing } from '@/components/blog-kit-marketing';
 
 import '@haroonwaves/blog-kit-react/dist/index.css'; // For Prism styles
 import '@haroonwaves/blog-kit-react/dist/style.css'; // For Component styles
@@ -90,8 +89,8 @@ export const metadata: Metadata = {
 		},
 	},
 	icons: {
-		icon: '/favicon.ico',
-		shortcut: '/favicon.ico',
+		icon: '/favicon.svg',
+		apple: '/favicon.svg',
 	},
 	manifest: '/site.webmanifest',
 };
@@ -107,7 +106,6 @@ export default function RootLayout({
 				<ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
 					<Header />
 					{children}
-					<BlogKitMarketing />
 				</ThemeProvider>
 			</body>
 		</html>

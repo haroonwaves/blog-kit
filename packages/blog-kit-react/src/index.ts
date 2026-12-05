@@ -20,6 +20,9 @@ export type { ContentPlaceholderProps } from './components/ContentPlaceholder';
 export { ContentLayout } from './components/ContentLayout';
 export type { ContentLayoutProps } from './components/ContentLayout';
 
+export { BlogKitBadge } from './components/BlogKitBadge';
+export type { BlogKitBadgeProps } from './components/BlogKitBadge';
+
 // Hooks
 export { useContent } from './hooks/useContent';
 

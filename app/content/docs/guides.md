@@ -6,14 +6,14 @@ description:
 date: 2024-01-04
 ---
 
-## Guides
+# Guides
 
 Practical guides for common tasks. If you haven't set up your site yet, start with the
 [Getting Started](/docs/getting-started) guide first.
 
 ---
 
-### Adding Search & Filtering
+## Adding Search & Filtering
 
 The `useContent` hook provides instant client-side search and category filtering. Pair it with the
 `Filter` and `ContentList` components for a complete interactive content list.
@@ -69,7 +69,7 @@ export default function BlogPage() {
 > 3. **Static Rendering (SSG)**: For individual content pages, always use SSG via
 >    `generateStaticParams()` for maximum speed.
 
-#### Server-Side Filtering
+### Server-Side Filtering
 
 If you prefer to filter on the server (e.g., for very large sites), you can use the `filterContent`
 and `getAvailableCategories` utility functions directly:
@@ -85,9 +85,9 @@ const filtered = filterContent(allBlogs, searchTerm, selectedCategory);
 
 ---
 
-### Customizing Components
+## Customizing Components
 
-#### Overriding ContentRenderer Elements
+### Overriding ContentRenderer Elements
 
 The `ContentRenderer` renders markdown using styled HTML elements. You can override any element by
 passing custom components through the `components` prop:
@@ -120,7 +120,7 @@ You can override any HTML element: `h1`–`h6`, `p`, `a`, `blockquote`, `code`, 
 `ul`, `ol`, `li`, `strong`, `em`, `del`, `hr`, `br`, `input` (checkboxes), and all table elements
 (`thead`, `tbody`, `tr`, `th`, `td`).
 
-#### Using classNames Props
+### Using classNames Props
 
 Several components accept a `classNames` prop for fine-grained style overrides without replacing the
 entire component:
@@ -153,7 +153,7 @@ entire component:
 />
 ```
 
-#### Loading Placeholders
+### Loading Placeholders
 
 Use `ContentPlaceholder` to show skeleton cards while your data loads:
 
@@ -167,13 +167,13 @@ function LoadingState() {
 
 ---
 
-### Dark Mode Setup
+## Dark Mode Setup
 
 Blog Kit components use a custom Tailwind `dark` variant that activates when the `<html>` element
 has the `dark` class. You need to set up a theme provider that toggles
 `document.documentElement.classList`.
 
-#### Next.js with next-themes
+### Next.js with next-themes
 
 ```tsx
 // app/providers.tsx

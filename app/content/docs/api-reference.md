@@ -6,19 +6,19 @@ description:
 date: 2024-01-06
 ---
 
-## API Reference
+# API Reference
 
 The complete reference for everything exported by Blog Kit. For tutorials and usage examples, see
 [Getting Started](/docs/getting-started) and [Guides](/docs/guides).
 
 ---
 
-### Core Package (`@haroonwaves/blog-kit-core`)
+## Core Package (`@haroonwaves/blog-kit-core`)
 
 All core functions require Node.js (`fs` module) and only work in server environments (Next.js
 SSR/SSG, Node.js scripts, etc.).
 
-#### `getAllContentMeta(config: ContentConfig): ContentMeta[]`
+### `getAllContentMeta(config: ContentConfig): ContentMeta[]`
 
 Returns an array of all content metadata sorted by date (newest first).
 
@@ -43,7 +43,7 @@ docsMeta.forEach((meta) => {
 });
 ```
 
-#### `getContent(slug: string, config: ContentConfig): Content | null`
+### `getContent(slug: string, config: ContentConfig): Content | null`
 
 Returns the full content data (metadata + body) for a specific slug.
 
@@ -73,11 +73,11 @@ if (doc) {
 
 ---
 
-### React Package (`@haroonwaves/blog-kit-react`)
+## React Package (`@haroonwaves/blog-kit-react`)
 
-#### Components
+### Components
 
-##### `ContentList`
+#### `ContentList`
 
 A stateless component that renders a list of content cards. Works with both server-side and
 client-side rendering.
@@ -96,7 +96,7 @@ client-side rendering.
 
 ---
 
-##### `ContentCard`
+#### `ContentCard`
 
 Renders a single content item card with category badges, reading time, and date.
 
@@ -112,7 +112,7 @@ Renders a single content item card with category badges, reading time, and date.
 
 ---
 
-##### `ContentRenderer`
+#### `ContentRenderer`
 
 Renders markdown content with syntax highlighting (Prism), GFM support, heading anchor links, and
 styled typography. Supports custom component overrides.
@@ -133,7 +133,7 @@ styled typography. Supports custom component overrides.
 
 ---
 
-##### `Filter`
+#### `Filter`
 
 A client component for searching and category filtering.
 
@@ -154,7 +154,7 @@ A client component for searching and category filtering.
 
 ---
 
-##### `ContentPlaceholder`
+#### `ContentPlaceholder`
 
 Renders animated skeleton loading cards.
 
@@ -165,7 +165,7 @@ Renders animated skeleton loading cards.
 
 ---
 
-##### `ContentLayout`
+#### `ContentLayout`
 
 A full-screen layout wrapper that applies standard light mode and dark mode background colors to
 keep theme backgrounds consistent.
@@ -177,7 +177,7 @@ keep theme backgrounds consistent.
 
 ---
 
-##### `BlogKitBadge`
+#### `BlogKitBadge`
 
 Renders the floating `"Built with Blog-kit"` badge in the bottom-right corner. Included
 automatically in `ContentRenderer` when `showBuiltWith` is `true`.
@@ -188,9 +188,9 @@ automatically in `ContentRenderer` when `showBuiltWith` is `true`.
 
 ---
 
-#### Hooks
+### Hooks
 
-##### `useContent(allContentMeta: ContentMeta[])`
+#### `useContent(allContentMeta: ContentMeta[])`
 
 A client-side hook that provides search and category filter state management with debounced search
 (500ms).
@@ -212,20 +212,20 @@ A client-side hook that provides search and category filter state management wit
 
 ---
 
-#### Utility Functions
+### Utility Functions
 
-##### `filterContent(items: ContentMeta[], searchTerm?: string, selectedCategory?: string | null): ContentMeta[]`
+#### `filterContent(items: ContentMeta[], searchTerm?: string, selectedCategory?: string | null): ContentMeta[]`
 
 Pure utility to filter content by search term (matches title and description) and/or category.
 Useful for server-side filtering or custom implementations outside of `useContent`.
 
-##### `getAvailableCategories(items: ContentMeta[]): string[]`
+#### `getAvailableCategories(items: ContentMeta[]): string[]`
 
 Returns a deduplicated array of all categories across the provided content metadata.
 
 ---
 
-### Types
+## Types
 
 All types are exported from both `@haroonwaves/blog-kit-core` and `@haroonwaves/blog-kit-react`.
 

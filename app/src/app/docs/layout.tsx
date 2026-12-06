@@ -1,22 +1,23 @@
+import { ContentLayout } from '@haroonwaves/blog-kit-react';
 import { DocsSidebar } from '@/components/docs-sidebar';
 import { MobileNav } from '@/components/mobile-nav';
 import { ScrollToTop } from '@/components/scroll-to-top';
 
 export default function DocsLayout({ children }: { children: React.ReactNode }) {
 	return (
-		<>
+		<ContentLayout className="bg-transparent! dark:bg-transparent!">
 			<ScrollToTop />
 			<MobileNav />
 			<div className="flex min-h-[calc(100vh-4rem)]">
 				<DocsSidebar />
 				<div className="flex flex-1 overflow-x-hidden">
 					<div className="mx-auto w-full max-w-7xl">
-						<main className="mx-auto max-w-5xl px-4 py-10 lg:px-8 lg:py-8">
+						<main className="mx-auto max-w-7xl px-4 lg:px-8 py-10 lg:py-5">
 							<div>{children}</div>
 						</main>
 					</div>
 				</div>
 			</div>
-		</>
+		</ContentLayout>
 	);
 }

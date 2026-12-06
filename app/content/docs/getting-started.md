@@ -6,12 +6,12 @@ description:
 date: 2024-01-02
 ---
 
-## Getting Started
+# Getting Started
 
 This guide walks you from zero to a fully working content site. By the end, you'll have a content
 list page and individual content pages — all statically generated for maximum performance.
 
-### 1. Install the Packages
+## 1. Install the Packages
 
 You need two packages: `core` for reading your markdown files, and `react` for rendering them.
 
@@ -25,7 +25,7 @@ yarn add @haroonwaves/blog-kit-core @haroonwaves/blog-kit-react
 
 > **Note:** The React package requires **React 19+** as a peer dependency.
 
-### 2. Import the Styles
+## 2. Import the Styles
 
 Blog Kit ships two CSS files. Import them **before** your app's global CSS so the component styles
 load correctly:
@@ -41,7 +41,7 @@ import './globals.css'; // Your app's CSS
 > `bk:text-2xl`), so library styles never clash with your app's Tailwind classes. Importing Blog
 > Kit's CSS first lets your app's base typography serve as the foundation.
 
-### 3. Write Your First Blog Post
+## 3. Write Your First Blog Post
 
 Create a markdown file with frontmatter metadata. Blog Kit uses
 [gray-matter](https://github.com/jonschlinkert/gray-matter) to parse frontmatter and
@@ -92,7 +92,7 @@ Welcome to my blog! This is my first post built with Blog Kit.
 
 - `categories` (string[]): Array of categories/tags for the content
 
-### 4. Create the Configuration
+## 4. Create the Configuration
 
 Define your configuration once and reuse it across pages:
 
@@ -106,7 +106,7 @@ export const contentConfig: ContentConfig = {
 };
 ```
 
-### 5. Create the Shared Blog Layout
+## 5. Create the Shared Blog Layout
 
 Create a nested layout file in your `/blog` directory. This wraps all blog routes in the
 `ContentLayout` component to ensure consistent background colors (`bg-gray-50` / `oklch(0.205 0 0)`)
@@ -125,7 +125,7 @@ export default function BlogLayout({ children }: { children: React.ReactNode }) 
 }
 ```
 
-### 6. Build the Blog List Page
+## 6. Build the Blog List Page
 
 ```tsx
 // app/blog/page.tsx
@@ -152,7 +152,7 @@ export default function BlogPage() {
 That's it — `ContentList` renders a responsive list of cards with category badges, reading time, and
 dates. No extra configuration needed.
 
-### 7. Build the Blog Post Page
+## 7. Build the Blog Post Page
 
 ```tsx
 // app/blog/[slug]/page.tsx
@@ -184,7 +184,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 `ContentRenderer` automatically handles markdown rendering with syntax highlighting, GFM support,
 heading anchor links, and beautiful typography — all out of the box.
 
-### Next Steps
+## Next Steps
 
 Your site is now fully functional! Here's what to explore next:
 

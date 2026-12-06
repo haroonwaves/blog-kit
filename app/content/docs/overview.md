@@ -6,7 +6,7 @@ description:
 date: 2024-01-01
 ---
 
-## Build Your Professional Site with Next.js & Blog Kit
+# Build Your Professional Site with Next.js & Blog Kit
 
 Blog Kit is a modern, Next.js-first toolkit designed to help you **build your own professional
 content site** with markdown in minutes. Whether you're creating a personal blog, documentation
@@ -16,9 +16,9 @@ high-performance site with minimal configuration.
 **Perfect for developers, writers, and content creators** who want full control over their content
 using the power of Next.js and React server components.
 
-### Key Features
+## Key Features
 
-#### Core Package
+### Core Package
 
 - ✅ Parse markdown files with frontmatter (using
   [gray-matter](https://github.com/jonschlinkert/gray-matter))
@@ -29,7 +29,7 @@ using the power of Next.js and React server components.
 - ✅ TypeScript support with full type definitions
 - ✅ Zero dependencies on React or UI frameworks
 
-#### React Package
+### React Package
 
 - ✅ Beautiful, customizable markdown rendering (using
   [react-markdown](https://github.com/remarkjs/react-markdown))
@@ -48,7 +48,7 @@ using the power of Next.js and React server components.
 - ✅ TypeScript support with full type definitions
 - ✅ Work seamlessly with Next.js App Router and Server Components
 
-### Use Cases
+## Use Cases
 
 Blog Kit is perfect for:
 
@@ -59,18 +59,18 @@ Blog Kit is perfect for:
 - **Technical Blogs** - Write about code with syntax highlighting
 - **Company Blogs** - Professional blog systems with minimal setup
 
-### Packages
+## Packages
 
 - **[@haroonwaves/blog-kit-core](https://www.npmjs.com/package/@haroonwaves/blog-kit-core)** - Core
   utilities for parsing markdown files with frontmatter
 - **[@haroonwaves/blog-kit-react](https://www.npmjs.com/package/@haroonwaves/blog-kit-react)** -
   React components and hooks for rendering content
 
-### Live Demo
+## Live Demo
 
 [haroonwaves.com/blog](https://haroonwaves.com/blog) - A full blog site built using Blog Kit.
 
-### Getting Started
+## Getting Started
 
 Ready to build your site? Get started in minutes:
 
